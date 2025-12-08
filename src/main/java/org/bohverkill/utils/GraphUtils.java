@@ -29,6 +29,10 @@ public final class GraphUtils {
         return Math.round(Math.sqrt(Math.pow((y2 - y1), 2) + Math.pow((x2 - x1), 2)));
     }
 
+    public static int euclideanDistance(int x1, int x2, int y1, int y2, int z1, int z2) {
+        return (int) Math.round(Math.sqrt(Math.pow((x2 - x1), 2) + Math.pow((y2 - y1), 2) + Math.pow((z2 - z1), 2)));
+    }
+
     public static int euclideanDistance(Cell cell1, Cell cell2) {
 //        return euclideanDistance(cell1.row(), cell1.column(), cell2.row(), cell2.column());
         return (int) Math.round(Math.sqrt(Math.pow((cell2.column() - cell1.column()), 2) + Math.pow((cell2.row() - cell1.row()), 2)));
