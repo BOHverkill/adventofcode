@@ -77,4 +77,8 @@ public final class StringUtils {
     public static int[] parseCharToIntegerToArray(final String string) {
         return parseCharToIntStream(string).toArray();
     }
+
+    public static int countOccurrence(String s, String occurrence) {
+        return s.length() - s.replace(occurrence, "").length();
+    }
 }
