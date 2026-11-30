@@ -97,7 +97,7 @@ public class Day5 {
         if (split.size() < 2) {
             throw new IllegalStateException("Malformed input: " + categoryString);
         }
-        final String headerString = split.get(0);
+        final String headerString = split.getFirst();
         final Matcher headerMatcher = CATEGORY_PATTERN.matcher(headerString);
         if (!headerMatcher.find()) {
             throw new IllegalStateException("Malformed input: " + headerString);
